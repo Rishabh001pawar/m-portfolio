@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rishabh Farkade // The Portfolio Project</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="antialiased selection:bg-sky-300/20">
+    <canvas id="star-canvas"></canvas>
+    <div
+      class="w-full max-w-7xl mx-auto lg:grid lg:grid-cols-2 lg:gap-24 px-6 md:px-12 py-12"
+    >
+      <header
+  class="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-1/2 lg:flex-col lg:justify-between lg:py-8"
+      >
+        <div>
+          <h1
+            class="text-4xl sm:text-5xl font-bold tracking-tight text-slate-200"
+          >
+            Rishabh Farkade
+          </h1>
+          <h2 class="mt-3 text-lg sm:text-xl font-medium text-slate-200">
+            Software Engineer & AI Enthusiast
+          </h2>
+          <p class="mt-4 max-w-xs leading-normal">
+            I weave code into experiences, turning logic and algorithms into living, breathing technology that powers the future.
+          </p>
+          <nav class="hidden lg:block mt-16" aria-label="In-page-navigation">
+            <ul class="w-max">
+              <li>
+                <a class="group flex items-center py-3" href="#skills">
+                  <span
+                    class="nav-indicator mr-4 h-px w-8 bg-slate-600 transition-all group-hover:w-16 group-hover:bg-slate-200"
+                  ></span>
+                  <span
+                    class="nav-text text-xs font-bold uppercase tracking-widest text-slate-500 group-hover:text-slate-200"
+                    >Skills</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a class="group flex items-center py-3" href="#education">
+                  <span
+                    class="nav-indicator mr-4 h-px w-8 bg-slate-600 transition-all group-hover:w-16 group-hover:bg-slate-200"
+                  ></span>
+                  <span
+                    class="nav-text text-xs font-bold uppercase tracking-widest text-slate-500 group-hover:text-slate-200"
+                    >Education</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a class="group flex items-center py-3" href="#experience">
+                  <span
+                    class="nav-indicator mr-4 h-px w-8 bg-slate-600 transition-all group-hover:w-16 group-hover:bg-slate-200"
+                  ></span>
+                  <span
+                    class="nav-text text-xs font-bold uppercase tracking-widest text-slate-500 group-hover:text-slate-200"
+                    >Experience</span
+                  >
+                </a>
+              </li>
+              <li>
+                <a class="group flex items-center py-3" href="#projects">
+                  <span
+                    class="nav-indicator mr-4 h-px w-8 bg-slate-600 transition-all group-hover:w-16 group-hover:bg-slate-200"
+                  ></span>
+                  <span
+                    class="nav-text text-xs font-bold uppercase tracking-widest text-slate-500 group-hover:text-slate-200"
+                    >Projects</span
+                  >
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="flex items-center mt-16 space-x-4">
+          <ul class="flex items-center" aria-label="Social media">
+            <li class="mr-5 shrink-0">
+              <a
+                class="block hover:text-slate-200"
+                href="https://github.com/Rishabh001pawar"
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="GitHub (opens in a new tab)"
+                title="GitHub"
+                ><i data-feather="github"></i
+              ></a>
+            </li>
+            <li class="mr-5 shrink-0">
+              <a
+                class="block hover:text-slate-200"
+                href="https://linkedin.com/in/Rishabh-farkade"
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="LinkedIn (opens in a new tab)"
+                title="LinkedIn"
+                ><i data-feather="linkedin"></i
+              ></a>
+            </li>
+            <li class="mr-5 shrink-0">
+              <a
+                class="block hover:text-slate-200"
+                href="https://leetcode.com/u/Rishabh007_/"
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="LeetCode (opens in a new tab)"
+                title="LeetCode"
+                ><i data-feather="code"></i
+              ></a>
+            </li>
+          </ul>
+          <button
+            id="darkModeToggle"
+            class="ml-4 px-3 py-2 rounded-full bg-slate-700 text-slate-200 hover:bg-slate-600 transition"
+            aria-label="Toggle dark mode"
+          >
+            🌙
+          </button>
+        </div>
+      </header>
+
+  <main class="pt-4 lg:w-1/2 lg:py-8">
+        <section
+          id="about"
+          class="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+          aria-label="About me"
+          data-aos="fade-up"
+        >
+          <h2
+            class="text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden mb-4"
+          >
+            About
+          </h2>
+          <p class="mb-4">
+            As a B.Tech student in
+            <strong>Computer science</strong>, I've dived deep into both
+            development and core computer science. My journey started with a
+            fascination for Java and Data Structures, which gave me a solid
+            foundation in algorithmic thinking.
+          </p>
+          <p class="mb-4">
+            This logical foundation naturally led me to the creative world of
+            development. I specialize in the <strong>Web development</strong>,
+            building responsive, full-stack applications that are both
+            functional and user-friendly. I'm passionate about writing clean,
+            efficient code and utilizing modern tools like
+            <strong>Tailwind CSS</strong> to bring designs to life.
+          </p>
+          <p>
+            My goal is to merge my expertise in technologies with my growing
+            knowledge in AI, creating intelligent, data-driven applications that
+            solve real-world problems.
+          </p>
+        </section>
+
+        <section
+          id="skills"
+          class="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+          aria-label="Skills"
+          data-aos="fade-up"
+        >
+          <h2
+            class="text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden mb-8"
+          >
+            Skills
+          </h2>
+          <div class="space-y-8">
+            <div>
+              <h3 class="font-bold text-slate-200 mb-2">Languages & Core CS</h3>
+              <ul class="flex flex-wrap">
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Java
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Python
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    DSA
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    HTML5
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    CSS3
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    SQL
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    DBMS
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    JavaScript
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    OS
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Networking
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    OOP
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div>
+              
+              <h3 class="font-bold text-slate-200 mb-2">
+                Frontend & Backend (MERN)
+              </h3>
+              <ul class="flex flex-wrap">
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    React
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Node.js
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Express.js
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    MongoDB
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Tailwind CSS
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-200 mb-2">Libraries & Tools</h3>
+              <ul class="flex flex-wrap">
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    NumPy
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Pandas
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    seaborn
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Matplotlib
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    vscode
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    linux
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    JupyterLab
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    IntelliJ
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    excel & ms word
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Git & GitHub
+                  </div>
+                </li>
+                <li class="mr-1.5 mt-2">
+                  <div
+                    class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300"
+                  >
+                    Power BI
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!--  Education Section  -->
+        <section id="education" class="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24" aria-label="Education" data-aos="fade-up">
+          <h2 class="text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden mb-8">Education</h2>
+          <div class="space-y-4">
+            <div class="bg-slate-800/60 rounded-lg p-4">
+              <h3 class="font-semibold text-sky-300">B.Tech in Computer Science</h3>
+              <p class="text-slate-200">Jai Narain College of Technology, 2022 - 2026</p>
+              <p class="text-slate-400 text-sm">Relevant Coursework: Data Structures, Algorithms, Web Development, Artificial Intelligence</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24" aria-label="Experience" data-aos="fade-up">
+          <h2 class="text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden mb-8">Experience</h2>
+          <div class="space-y-4">
+            <div class="bg-slate-800/60 rounded-lg p-4">
+              <h3 class="font-semibold text-sky-300">Software Engineering Intern</h3>
+              <p class="text-slate-200">ABC Tech Solutions, Summer 2024</p>
+              <p class="text-slate-400 text-sm">Worked on full-stack web development projects, optimized backend APIs, and collaborated in an agile team.</p>
+            </div>
+            <div class="bg-slate-800/60 rounded-lg p-4">
+              <h3 class="font-semibold text-sky-300">Open Source Contributor</h3>
+              <p class="text-slate-200">Various Projects, 2023 - Present</p>
+              <p class="text-slate-400 text-sm">Contributed to open source repositories in web development and machine learning.</p>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="projects"
+          class="scroll-mt-16 lg:scroll-mt-24"
+          aria-label="Selected projects"
+          data-aos="fade-up"
+        >
+          <h2
+            class="text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden mb-8"
+          >
+            Projects
+          </h2>
+          <ul class="group/list">
+            <li class="mb-12">
+              <div class="project-card group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50 border border-transparent rounded-lg p-4">
+                <div class="absolute -inset-4 z-0 hidden rounded-md transition motion-reduce:transition-none lg:block card-border"
+                  style="background: radial-gradient(300px circle at 100% 0%, rgba(56, 189, 248, 0.1), transparent 70%); opacity: 0;"></div>
+                <div class="z-10 sm:order-2 sm:col-span-6">
+                  <h3>
+                    <a class="inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-sky-300 focus-visible:text-sky-300 group/link text-base" href="https://github.com/Rishabh001pawar/QuikAI" target="_blank" rel="noreferrer noopener" aria-label="AI Hand Detection Game (opens in a new tab)">
+                      <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:block"></span>
+                      <span>  QuikAI ·
+                        <span class="inline-block">  AI-Powered Tools Platform
+                          <i data-feather="arrow-up-right" class="inline-block h-4 w-4 shrink-0 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 group-focus-visible/link:-translate-y-1 group-focus-visible/link:translate-x-1 motion-reduce:transition-none ml-1 translate-y-px"></i>
+                        </span>
+                      </span>
+                    </a>
+                  </h3>
+                  <p class="mt-2 text-sm leading-normal">An AI-powered tool that delivers instant, intelligent responses to your queries, built to explore natural language processing and real-time decision-making</p>
+                  <ul class="mt-2 flex flex-wrap" aria-label="Technologies used:">
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">React</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">node.js</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">Express.js</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">MongoDB</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">tailwindcss</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">Api Integration</div></li>
+                  </ul>
+                </div>
+                <div class="flex items-center justify-center sm:order-1 sm:col-span-2 sm:translate-y-1">
+                  <i data-feather="cpu" class="h-16 w-16 text-sky-400"></i>
+                </div>
+              </div>
+            </li>
+
+            <li class="mb-12">
+              <div class="project-card group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50 border border-transparent rounded-lg p-4">
+                <div class="absolute -inset-4 z-0 hidden rounded-md transition motion-reduce:transition-none lg:block card-border"
+                  style="background: radial-gradient(300px circle at 100% 0%, rgba(139, 92, 246, 0.1), transparent 70%); opacity: 0;"></div>
+                <div class="z-10 sm:order-2 sm:col-span-6">
+                  <h3>
+                    <a class="inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-sky-300 focus-visible:text-sky-300 group/link text-base" href="https://github.com/Rishabh001pawar/Convo" target="_blank" rel="noreferrer noopener" aria-label="Credit Risk Modeling (opens in a new tab)">
+                      <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:block"></span>
+                      <span>convo·
+                        <span class="inline-block">social media platform
+                          <i data-feather="arrow-up-right" class="inline-block h-4 w-4 shrink-0 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 group-focus-visible/link:-translate-y-1 group-focus-visible/link:translate-x-1 motion-reduce:transition-none ml-1 translate-y-px"></i>
+                        </span>
+                      </span>
+                    </a>
+                  </h3>
+                  <p class="mt-2 text-sm leading-normal">An AI-driven chat platform that enables seamless, real-time conversations with smart responses, built to explore natural language understanding and human-AI interaction..</p>
+                  <ul class="mt-2 flex flex-wrap" aria-label="Technologies used:">
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">React</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">node.js</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">mongodb</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">vite</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">tailwindcss</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">cleark auth</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">Express.js</div></li>
+                  </ul>
+                </div>
+                <div class="flex items-center justify-center sm:order-1 sm:col-span-2 sm:translate-y-1">
+                  <i data-feather="message-circle" class="h-16 w-16 text-purple-500"></i>
+                </div>
+              </div>
+            </li>
+
+            <li class="mb-12">
+              <div class="project-card group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50 border border-transparent rounded-lg p-4">
+                <div class="absolute -inset-4 z-0 hidden rounded-md transition motion-reduce:transition-none lg:block card-border"
+                  style="background: radial-gradient(300px circle at 100% 0%, rgba(56, 189, 248, 0.1), transparent 70%); opacity: 0;"></div>
+                <div class="z-10 sm:order-2 sm:col-span-6">
+                  <h3>
+                    <a class="inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-sky-300 focus-visible:text-sky-300 group/link text-base" href="https://github.com/Rishabh001pawar/AIScribe-" target="_blank" rel="noreferrer noopener" aria-label="Canvas Drawing App (opens in a new tab)">
+                      <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:block"></span>
+                      <span>  AIScribe
+                        <span class="inline-block">AI-Powered Note Taking App 
+                          <i data-feather="arrow-up-right" class="inline-block h-4 w-4 shrink-0 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 group-focus-visible/link:-translate-y-1 group-focus-visible/link:translate-x-1 motion-reduce:transition-none ml-1 translate-y-px"></i>
+                        </span>
+                      </span>
+                    </a>
+                  </h3>
+                  <p class="mt-2 text-sm leading-normal">An AI-powered writing assistant that helps create, edit, and refine content in real-time, built to explore generative AI and productivity-focused applications</p>
+                  <ul class="mt-2 flex flex-wrap" aria-label="Technologies used:">
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">JavaScript</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">HTML5 Canvas</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">CSS3</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">mongodb</div></li>
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">Api Integration</div></li>
+                  </ul>
+                </div>
+                <div class="flex items-center justify-center sm:order-1 sm:col-span-2 sm:translate-y-1">
+                  <i data-feather="edit-3" class="h-16 w-16 text-sky-400"></i>
+                </div>
+              </div>
+            </li>
+            <li class="mb-12">
+              <div class="project-card group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50 border border-transparent rounded-lg p-4">
+                <div class="absolute -inset-4 z-0 hidden rounded-md transition motion-reduce:transition-none lg:block card-border"
+                  style="background: radial-gradient(300px circle at 100% 0%, rgba(56, 189, 248, 0.1), transparent 70%); opacity: 0;"></div>
+                <div class="z-10 sm:order-2 sm:col-span-6">
+                  <h3>
+                    <a class="inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-sky-300 focus-visible:text-sky-300 group/link text-base" href="https://github.com/Rishabh001pawar/CPU-Scheduling-Algorithm-Visualizer-" target="_blank" rel="noreferrer noopener" aria-label="Canvas Drawing App (opens in a new tab)">
+                      <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:block"></span>
+                      <span> CPU Scheduling 
+                        <span class="inline-block">Algorithm Visualizer 
+                          <i data-feather="arrow-up-right" class="inline-block h-4 w-4 shrink-0 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 group-focus-visible/link:-translate-y-1 group-focus-visible/link:translate-x-1 motion-reduce:transition-none ml-1 translate-y-px"></i>
+                        </span>
+                      </span>
+                    </a>
+                  </h3>
+                  <p class="mt-2 text-sm leading-normal">An interactive tool that visually simulates CPU scheduling algorithms like FCFS, SJF, and Round Robin, built to explore process management and operating system concepts</p>
+                  <ul class="mt-2 flex flex-wrap" aria-label="Technologies used:">
+                    <li class="mr-1.5 mt-2"><div class="flex items-center rounded-full bg-sky-400/10 px-3 py-1 text-xs font-medium leading-5 text-sky-300">Java</div></li>
+                   
+                  </ul>
+                </div>
+                <div class="flex items-center justify-center sm:order-1 sm:col-span-2 sm:translate-y-1">
+                  <i data-feather="shuffle" class="h-16 w-16 text-sky-400"></i>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <footer class="text-center mt-24 text-sm text-slate-600">
+          <p>&copy; 2025 Rishabh Farkade. All rights reserved.</p>
+          <div class="flex justify-center space-x-4 mt-2">
+            <a
+              href="https://github.com/Rishabh001pawar"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+              class="hover:text-slate-200"
+              ><i data-feather="github"></i
+            ></a>
+            <a
+              href="https://linkedin.com/in/Rishabh-farkade"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              class="hover:text-slate-200"
+              ><i data-feather="linkedin"></i
+            ></a>
+            <a
+              href="https://leetcode.com/u/Rishabh007_/"
+              target="_blank"
+              rel="noopener"
+              aria-label="leetcode"
+              class="hover:text-slate-200"
+              ><i data-feather="code"></i
+            ></a>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
